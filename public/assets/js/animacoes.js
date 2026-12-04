@@ -2,7 +2,6 @@
   'use strict';
 
   var raiz = document.documentElement;
-  raiz.classList.add('js');
 
   var movimentoReduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var temObserver = 'IntersectionObserver' in window;

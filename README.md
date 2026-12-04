@@ -50,7 +50,7 @@ Abra `http://127.0.0.1:8000`. Encerre com `Ctrl+C`. Use um servidor HTTP para te
 
 - Edite os textos, contatos, métricas e metadados em `public/index.html`. Atualize todas as ocorrências de métricas e contatos repetidos.
 - Preserve a ordem dos estilos: `base.css`, `layout.css`, `animacoes.css`. Preserve `defer` nos scripts.
-- Use nomes em minúsculas, sem espaços ou acentos e com hífens. Vídeos seguem `weslley-monteiro-campanha-<marca>.mp4`.
+- Use nomes em minúsculas, sem espaços ou acentos e com hífens. Vídeos seguem `weslley-monteiro-campanha-<marca>.mp4`, com a capa ao lado em `weslley-monteiro-campanha-<marca>-poster.jpg` (720px de largura).
 - As fotografias já seguem nomes descritivos: mantenha as versões `800` e `1600`, os pares WebP/JPG e os respectivos `srcset`, `sizes`, `width` e `height`.
 - Mantenha o conteúdo disponível sem JavaScript e respeite a preferência por movimento reduzido. O ano é preenchido por `public/assets/js/site.js`.
 - Ao substituir mídia mantendo o nome, considere o cache de até sete dias. Prefira outro nome e atualize as referências para tornar a nova versão identificável.
