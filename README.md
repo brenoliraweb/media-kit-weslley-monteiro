@@ -57,7 +57,7 @@ Abra `http://127.0.0.1:8000`. Encerre com `Ctrl+C`. Use um servidor HTTP para te
 
 ## Publicação
 
-O destino de hospedagem é a Vercel e o endereço atual de produção é **https://weslleymonteiro.vercel.app/**.
+O destino de hospedagem é a Vercel e o domínio oficial é **https://weslleymonteiroof.com.br/**, sem `www`.
 
 Importe este repositório no projeto da Vercel e mantenha **Root Directory** na raiz do repositório, onde está `vercel.json`. A configuração versionada define:
 
@@ -68,16 +68,19 @@ Importe este repositório no projeto da Vercel e mantenha **Root Directory** na 
 
 Somente o conteúdo de `public` será servido. Os documentos e arquivos de origem em `docs` ficam fora da saída publicada. A `.vercelignore` também exclui esses materiais do envio pela CLI. Não selecione `public` como Root Directory: essa opção deixaria o `vercel.json` fora da raiz do projeto.
 
-As URLs de canonical, Open Graph, Twitter, JSON-LD, robots e sitemap usam `https://weslleymonteiro.vercel.app/`. Não há redirecionamentos para domínio personalizado. O site e seus arquivos são servidos diretamente pela Vercel.
+As URLs de canonical, Open Graph, Twitter, JSON-LD, robots e sitemap usam `https://weslleymonteiroof.com.br/`.
 
-### Domínio personalizado futuro
+### Domínio e DNS
 
-O domínio `weslleymonteiroof.com.br` ainda não foi comprado e não faz parte da configuração ativa. O site funciona pelo endereço da Vercel sem depender dessa compra.
+O domínio `weslleymonteiroof.com.br` foi registrado em 03/12/2026. Os redirecionamentos ficam no painel da Vercel, não no `vercel.json`, para só serem ativados depois que o domínio estiver validado (redirecionar antes disso deixa o site sem estilos e mídias).
 
-Depois da compra, vincule o domínio ao projeto, configure os registros DNS indicados pela Vercel e valide o HTTPS. Só então atualize as URLs em `public/index.html`, `public/robots.txt` e `public/sitemap.xml` e avalie adicionar redirecionamentos. Antecipar o redirecionamento impede que estilos e mídias carreguem enquanto o novo domínio estiver indisponível.
+1. No projeto da Vercel, abra **Settings → Domains** e adicione `weslleymonteiroof.com.br` ao ambiente de produção. Aceite a sugestão de adicionar também `www.weslleymonteiroof.com.br`, escolhendo a opção em que o `www` **redireciona para o domínio sem `www`**.
+2. No Registro.br, em **DNS** do domínio, crie os registros exibidos pela Vercel: um **A** para a raiz e um **CNAME** para `www`. Copie os valores exatos do painel. Se a Vercel pedir comprovação de propriedade, adicione o **TXT** informado.
+3. Aguarde o painel mostrar **Valid Configuration** e o certificado HTTPS emitido para os dois endereços.
+4. Só então edite `weslleymonteiro.vercel.app` em **Settings → Domains** e configure o redirecionamento permanente (308) para `weslleymonteiroof.com.br`.
 
 Referências oficiais: [configuração de builds e diretório de saída](https://vercel.com/docs/builds/configure-a-build), [configuração estática e redirecionamentos](https://vercel.com/docs/project-configuration/vercel-json) e [domínio personalizado e DNS](https://vercel.com/docs/domains/set-up-custom-domain).
 
-Após o deploy, confira a página inicial, as mídias, `/robots.txt`, `/sitemap.xml` e `/site.webmanifest` no endereço da Vercel. Se o navegador tiver guardado os redirecionamentos permanentes da configuração anterior, confira em uma janela anônima ou limpe o cache. `/docs/`, `/README.md` e `/CLAUDE.md` devem retornar 404. A revisão visual no navegador continua pendente da etapa anterior.
+Após o deploy, confira a página inicial, as mídias, `/robots.txt`, `/sitemap.xml` e `/site.webmanifest` em `https://weslleymonteiroof.com.br/`, além do HTTPS e dos redirecionamentos de `www` e do endereço da Vercel. Confira em uma janela anônima para evitar cache de redirecionamentos antigos. `/docs/`, `/README.md` e `/CLAUDE.md` devem retornar 404. A revisão visual no navegador continua pendente da etapa anterior.
 
 Antes do uso oficial, confirme os dados do cliente, especialmente a medida de tórax ainda preenchida como `00` e os créditos das fotografias. Confira também a aparência em desktop e celular, a navegação por teclado, os vídeos, os contatos e o conteúdo sem JavaScript e com movimento reduzido.

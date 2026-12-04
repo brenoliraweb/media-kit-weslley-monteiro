@@ -20,7 +20,7 @@ Reorganização do repositório realizada em 25/11/2026. O escopo foi a estrutur
 
 - Confirmar a medida de **tórax**, atualmente `00` no HTML. Não foi substituída por um valor presumido.
 - Confirmar com o cliente idade, demais medidas, métricas, campanhas, WhatsApp e e-mail. A presença desses dados no código não comprova sua aprovação ou atualização.
-- Endereço atual de produção: `https://weslleymonteiro.vercel.app/`. As URLs de SEO usam esse endereço, sem redirecionamentos. O domínio `weslleymonteiroof.com.br` ainda não foi comprado e será configurado somente depois da compra e da validação do DNS e HTTPS.
+- Domínio oficial registrado em 03/12/2026: `https://weslleymonteiroof.com.br/`. As URLs de SEO já usam esse domínio. Falta vinculá-lo ao projeto da Vercel, criar os registros DNS no Registro.br e, depois da validação, redirecionar `www` e `weslleymonteiro.vercel.app` para ele.
 - Confirmar os créditos de fotografia a exibir. Não há crédito publicado no HTML atual.
 
 ## Verificação final no navegador
